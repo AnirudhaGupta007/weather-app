@@ -100,3 +100,10 @@ body {
     opacity: 0.85;
     margin: 0.3rem 0;
 }
+
+.location p {
+    font-size: 0.9rem;
+    opacity: 0.6;
+    margin-top: 0.5rem;
+    letter-spacing: 0.5px;
+}
