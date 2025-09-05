@@ -82,3 +82,14 @@ body {
     height: 100px;
     margin-bottom: 0.5rem;
 }
+
+.temperature p {
+    font-size: 3.5rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.temperature p:hover {
+    color: #ffd700;
+}
