@@ -107,3 +107,11 @@ body {
     margin-top: 0.5rem;
     letter-spacing: 0.5px;
 }
+
+.weather-details {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
