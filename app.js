@@ -11,3 +11,17 @@ let weather = {
     windSpeed: 0,
     feelsLike: 0
 };
+
+const elements = {
+    icon: document.getElementById('weather-icon'),
+    temp: document.getElementById('temp-value'),
+    desc: document.getElementById('weather-desc'),
+    location: document.getElementById('location-text'),
+    humidity: document.getElementById('humidity'),
+    wind: document.getElementById('wind-speed'),
+    feelsLike: document.getElementById('feels-like'),
+    searchInput: document.getElementById('search-input'),
+    searchBtn: document.getElementById('search-btn'),
+    notification: document.getElementById('notification'),
+    notifText: document.getElementById('notif-text')
+};
