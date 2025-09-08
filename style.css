@@ -134,3 +134,16 @@ body {
     font-size: 1rem;
     font-weight: 500;
 }
+
+.notification {
+    background: rgba(231, 76, 60, 0.3);
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+    display: none;
+    font-size: 0.85rem;
+}
+
+.notification.active {
+    display: block;
+}
