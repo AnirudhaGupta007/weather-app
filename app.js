@@ -33,3 +33,9 @@ function getLocation() {
         showNotification('Geolocation is not supported by this browser');
     }
 }
+
+function onPositionSuccess(position) {
+    const lat = position.coords.latitude;
+    const lon = position.coords.longitude;
+    fetchWeatherByCoords(lat, lon);
+}
