@@ -39,3 +39,16 @@ function onPositionSuccess(position) {
     const lon = position.coords.longitude;
     fetchWeatherByCoords(lat, lon);
 }
+
+function onPositionError(error) {
+    switch (error.code) {
+        case error.PERMISSION_DENIED:
+            showNotification('Location access denied. Search for a city instead.');
+            break;
+        case error.POSITION_UNAVAILABLE:
+            showNotification('Location information unavailable');
+            break;
+        default:
+            showNotification('Could not get your location');
+    }
+}
