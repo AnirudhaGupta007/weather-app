@@ -25,3 +25,11 @@ const elements = {
     notification: document.getElementById('notification'),
     notifText: document.getElementById('notif-text')
 };
+
+function getLocation() {
+    if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(onPositionSuccess, onPositionError);
+    } else {
+        showNotification('Geolocation is not supported by this browser');
+    }
+}
