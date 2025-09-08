@@ -52,3 +52,16 @@ function onPositionError(error) {
             showNotification('Could not get your location');
     }
 }
+
+async function fetchWeatherByCoords(lat, lon) {
+    try {
+        const url = `${BASE_URL}?lat=${lat}&lon=${lon}&appid=${API_KEY}&units=metric`;
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Weather data not found');
+        const data = await response.json();
+        updateWeatherData(data);
+        displayWeather();
+    } catch (err) {
+        showNotification('Failed to fetch weather data');
+    }
+}
