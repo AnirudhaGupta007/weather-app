@@ -100,3 +100,7 @@ function displayWeather() {
     elements.feelsLike.innerHTML = `${weather.feelsLike}&deg;`;
     weather.temperature.unit = 'celsius';
 }
+
+function celsiusToFahrenheit(temp) {
+    return Math.round((temp * 9 / 5) + 32);
+}
