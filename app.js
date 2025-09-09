@@ -78,3 +78,14 @@ async function fetchWeatherByCity(city) {
         showNotification('City not found. Please try again.');
     }
 }
+
+function updateWeatherData(data) {
+    weather.temperature.value = Math.round(data.main.temp);
+    weather.description = data.weather[0].description;
+    weather.iconId = data.weather[0].icon;
+    weather.city = data.name;
+    weather.country = data.sys.country;
+    weather.humidity = data.main.humidity;
+    weather.windSpeed = Math.round(data.wind.speed * 3.6);
+    weather.feelsLike = Math.round(data.main.feels_like);
+}
