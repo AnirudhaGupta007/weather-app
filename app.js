@@ -65,3 +65,16 @@ async function fetchWeatherByCoords(lat, lon) {
         showNotification('Failed to fetch weather data');
     }
 }
+
+async function fetchWeatherByCity(city) {
+    try {
+        const url = `${BASE_URL}?q=${encodeURIComponent(city)}&appid=${API_KEY}&units=metric`;
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('City not found');
+        const data = await response.json();
+        updateWeatherData(data);
+        displayWeather();
+    } catch (err) {
+        showNotification('City not found. Please try again.');
+    }
+}
