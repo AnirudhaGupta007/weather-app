@@ -89,3 +89,14 @@ function updateWeatherData(data) {
     weather.windSpeed = Math.round(data.wind.speed * 3.6);
     weather.feelsLike = Math.round(data.main.feels_like);
 }
+
+function displayWeather() {
+    elements.icon.src = `icons/${weather.iconId}.png`;
+    elements.temp.innerHTML = `${weather.temperature.value}&deg;C`;
+    elements.desc.textContent = weather.description;
+    elements.location.textContent = `${weather.city}, ${weather.country}`;
+    elements.humidity.textContent = `${weather.humidity}%`;
+    elements.wind.textContent = `${weather.windSpeed} km/h`;
+    elements.feelsLike.innerHTML = `${weather.feelsLike}&deg;`;
+    weather.temperature.unit = 'celsius';
+}
