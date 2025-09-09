@@ -104,3 +104,15 @@ function displayWeather() {
 function celsiusToFahrenheit(temp) {
     return Math.round((temp * 9 / 5) + 32);
 }
+
+elements.temp.addEventListener('click', function () {
+    if (weather.temperature.value === 0) return;
+    if (weather.temperature.unit === 'celsius') {
+        const f = celsiusToFahrenheit(weather.temperature.value);
+        this.innerHTML = `${f}&deg;F`;
+        weather.temperature.unit = 'fahrenheit';
+    } else {
+        this.innerHTML = `${weather.temperature.value}&deg;C`;
+        weather.temperature.unit = 'celsius';
+    }
+});
