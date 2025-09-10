@@ -124,3 +124,11 @@ function showNotification(msg) {
         elements.notification.classList.remove('active');
     }, 4000);
 }
+
+elements.searchBtn.addEventListener('click', function () {
+    const city = elements.searchInput.value.trim();
+    if (city) {
+        fetchWeatherByCity(city);
+        elements.searchInput.value = '';
+    }
+});
