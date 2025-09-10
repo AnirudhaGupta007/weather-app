@@ -116,3 +116,11 @@ elements.temp.addEventListener('click', function () {
         weather.temperature.unit = 'celsius';
     }
 });
+
+function showNotification(msg) {
+    elements.notifText.textContent = msg;
+    elements.notification.classList.add('active');
+    setTimeout(() => {
+        elements.notification.classList.remove('active');
+    }, 4000);
+}
