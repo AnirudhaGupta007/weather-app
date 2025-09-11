@@ -132,3 +132,13 @@ elements.searchBtn.addEventListener('click', function () {
         elements.searchInput.value = '';
     }
 });
+
+elements.searchInput.addEventListener('keypress', function (e) {
+    if (e.key === 'Enter') {
+        const city = this.value.trim();
+        if (city) {
+            fetchWeatherByCity(city);
+            this.value = '';
+        }
+    }
+});
