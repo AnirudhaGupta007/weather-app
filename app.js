@@ -142,3 +142,6 @@ elements.searchInput.addEventListener('keypress', function (e) {
         }
     }
 });
+
+// Initialize app
+window.addEventListener('load', getLocation);
