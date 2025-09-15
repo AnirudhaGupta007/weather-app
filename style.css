@@ -189,3 +189,10 @@ body {
     text-transform: uppercase;
     letter-spacing: 1px;
 }
+
+.forecast-grid {
+    display: flex;
+    gap: 0.5rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+}
