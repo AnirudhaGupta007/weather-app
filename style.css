@@ -174,3 +174,18 @@ body {
         align-items: center;
     }
 }
+
+.forecast-container {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.forecast-container h3 {
+    font-size: 0.9rem;
+    font-weight: 400;
+    opacity: 0.6;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
