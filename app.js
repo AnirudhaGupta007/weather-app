@@ -146,3 +146,15 @@ elements.searchInput.addEventListener('keypress', function (e) {
 
 // Initialize app
 window.addEventListener('load', getLocation);
+
+async function fetchForecastByCoords(lat, lon) {
+    try {
+        const url = `${FORECAST_URL}?lat=${lat}&lon=${lon}&appid=${API_KEY}&units=metric`;
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Forecast not found');
+        const data = await response.json();
+        displayForecast(data);
+    } catch (err) {
+        console.error('Forecast error:', err);
+    }
+}
