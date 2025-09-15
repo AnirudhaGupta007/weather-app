@@ -1,5 +1,6 @@
 const API_KEY = ''; // Get from openweathermap.org
 const BASE_URL = 'https://api.openweathermap.org/data/2.5/weather';
+const FORECAST_URL = 'https://api.openweathermap.org/data/2.5/forecast';
 
 let weather = {
     temperature: { value: 0, unit: 'celsius' },
