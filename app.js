@@ -39,6 +39,7 @@ function onPositionSuccess(position) {
     const lat = position.coords.latitude;
     const lon = position.coords.longitude;
     fetchWeatherByCoords(lat, lon);
+    fetchForecastByCoords(lat, lon);
 }
 
 function onPositionError(error) {
