@@ -76,6 +76,7 @@ async function fetchWeatherByCity(city) {
         const data = await response.json();
         updateWeatherData(data);
         displayWeather();
+        fetchForecastByCity(city);
     } catch (err) {
         showNotification('City not found. Please try again.');
     }
