@@ -158,3 +158,15 @@ async function fetchForecastByCoords(lat, lon) {
         console.error('Forecast error:', err);
     }
 }
+
+async function fetchForecastByCity(city) {
+    try {
+        const url = `${FORECAST_URL}?q=${encodeURIComponent(city)}&appid=${API_KEY}&units=metric`;
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Forecast not found');
+        const data = await response.json();
+        displayForecast(data);
+    } catch (err) {
+        console.error('Forecast error:', err);
+    }
+}
