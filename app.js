@@ -170,3 +170,20 @@ async function fetchForecastByCity(city) {
         console.error('Forecast error:', err);
     }
 }
+
+function displayForecast(data) {
+    const grid = document.getElementById('forecast-grid');
+    grid.innerHTML = '';
+    const dailyData = data.list.filter((item, index) => index % 8 === 0).slice(0, 5);
+    const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    dailyData.forEach(day => {
+        const date = new Date(day.dt * 1000);
+        const dayName = days[date.getDay()];
+        const temp = Math.round(day.main.temp);
+        const icon = day.weather[0].icon;
+        const card = document.createElement('div');
+        card.className = 'forecast-day';
+        card.innerHTML = `<p class='day-name'>${dayName}</p><img src='icons/${icon}.png' alt='forecast'><p class='day-temp'>${temp}&deg;</p>`;
+        grid.appendChild(card);
+    });
+}
