@@ -67,6 +67,8 @@ async function fetchWeatherByCoords(lat, lon) {
         displayWeather();
     } catch (err) {
         showNotification('Failed to fetch weather data');
+    } finally {
+        elements.loading.classList.remove('active');
     }
 }
 
@@ -82,6 +84,8 @@ async function fetchWeatherByCity(city) {
         fetchForecastByCity(city);
     } catch (err) {
         showNotification('City not found. Please try again.');
+    } finally {
+        elements.loading.classList.remove('active');
     }
 }
 
