@@ -57,6 +57,7 @@ function onPositionError(error) {
 }
 
 async function fetchWeatherByCoords(lat, lon) {
+    elements.loading.classList.add('active');
     try {
         const url = `${BASE_URL}?lat=${lat}&lon=${lon}&appid=${API_KEY}&units=metric`;
         const response = await fetch(url);
@@ -70,6 +71,7 @@ async function fetchWeatherByCoords(lat, lon) {
 }
 
 async function fetchWeatherByCity(city) {
+    elements.loading.classList.add('active');
     try {
         const url = `${BASE_URL}?q=${encodeURIComponent(city)}&appid=${API_KEY}&units=metric`;
         const response = await fetch(url);
