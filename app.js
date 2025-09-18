@@ -14,6 +14,7 @@ let weather = {
 };
 
 const elements = {
+    loading: document.getElementById('loading'),
     icon: document.getElementById('weather-icon'),
     temp: document.getElementById('temp-value'),
     desc: document.getElementById('weather-desc'),
