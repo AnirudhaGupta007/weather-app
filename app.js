@@ -196,3 +196,9 @@ function displayForecast(data) {
         grid.appendChild(card);
     });
 }
+
+function getCurrentDate() {
+    const now = new Date();
+    const options = { weekday: 'long', day: 'numeric', month: 'short', year: 'numeric' };
+    return now.toLocaleDateString('en-US', options);
+}
