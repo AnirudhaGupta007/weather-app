@@ -251,3 +251,9 @@ body {
 @keyframes spin {
     to { transform: rotate(360deg); }
 }
+
+.date-time p {
+    font-size: 0.85rem;
+    opacity: 0.5;
+    margin-bottom: 0.5rem;
+}
