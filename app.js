@@ -154,7 +154,10 @@ elements.searchInput.addEventListener('keypress', function (e) {
 });
 
 // Initialize app
-window.addEventListener('load', getLocation);
+window.addEventListener('load', function () {
+    document.getElementById('current-date').textContent = getCurrentDate();
+    getLocation();
+});
 
 async function fetchForecastByCoords(lat, lon) {
     try {
