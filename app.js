@@ -100,6 +100,8 @@ function updateWeatherData(data) {
     weather.humidity = data.main.humidity;
     weather.windSpeed = Math.round(data.wind.speed * 3.6);
     weather.feelsLike = Math.round(data.main.feels_like);
+    weather.pressure = data.main.pressure;
+    weather.visibility = Math.round((data.visibility || 0) / 1000);
 }
 
 function displayWeather() {
