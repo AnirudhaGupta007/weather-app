@@ -10,7 +10,9 @@ let weather = {
     country: '',
     humidity: 0,
     windSpeed: 0,
-    feelsLike: 0
+    feelsLike: 0,
+    pressure: 0,
+    visibility: 0
 };
 
 const elements = {
