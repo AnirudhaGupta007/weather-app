@@ -112,6 +112,8 @@ function displayWeather() {
     elements.humidity.textContent = `${weather.humidity}%`;
     elements.wind.textContent = `${weather.windSpeed} km/h`;
     elements.feelsLike.innerHTML = `${weather.feelsLike}&deg;`;
+    document.getElementById('pressure').textContent = `${weather.pressure} hPa`;
+    document.getElementById('visibility').textContent = `${weather.visibility} km`;
     weather.temperature.unit = 'celsius';
 }
 
