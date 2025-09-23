@@ -170,9 +170,7 @@ body {
     }
 
     .weather-details {
-        flex-direction: column;
-        gap: 1rem;
-        align-items: center;
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
