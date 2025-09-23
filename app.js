@@ -211,3 +211,18 @@ function getCurrentDate() {
     const options = { weekday: 'long', day: 'numeric', month: 'short', year: 'numeric' };
     return now.toLocaleDateString('en-US', options);
 }
+
+let recentSearches = JSON.parse(localStorage.getItem('recentCities') || '[]');
+
+function addToRecent(city) {
+    recentSearches = recentSearches.filter(c => c.toLowerCase() !== city.toLowerCase());
+    recentSearches.unshift(city);
+    if (recentSearches.length > 5) recentSearches.pop();
+    localStorage.setItem('recentCities', JSON.stringify(recentSearches));
+    renderRecent();
+}
+
+function renderRecent() {
+    const container = document.getElementById('recent-searches');
+    container.innerHTML = recentSearches.map(c => `<button class='recent-tag' onclick='fetchWeatherByCity("${c}")'>${c}</button>`).join('');
+}
