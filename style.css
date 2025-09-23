@@ -256,3 +256,27 @@ body {
     opacity: 0.5;
     margin-bottom: 0.5rem;
 }
+
+.recent-searches {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+    justify-content: center;
+}
+
+.recent-tag {
+    padding: 0.3rem 0.8rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: background 0.3s;
+    border: none;
+    color: #fff;
+    font-family: inherit;
+}
+
+.recent-tag:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
