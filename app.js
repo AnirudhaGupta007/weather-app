@@ -163,6 +163,7 @@ elements.searchInput.addEventListener('keypress', function (e) {
 // Initialize app
 window.addEventListener('load', function () {
     document.getElementById('current-date').textContent = getCurrentDate();
+    renderRecent();
     getLocation();
 });
 
