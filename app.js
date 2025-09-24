@@ -84,6 +84,7 @@ async function fetchWeatherByCity(city) {
         updateWeatherData(data);
         displayWeather();
         fetchForecastByCity(city);
+        addToRecent(city);
     } catch (err) {
         showNotification('City not found. Please try again.');
     } finally {
