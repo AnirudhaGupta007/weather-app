@@ -280,3 +280,12 @@ body {
 .recent-tag:hover {
     background: rgba(255, 255, 255, 0.25);
 }
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+.weather-icon img {
+    animation: bounce 3s ease-in-out infinite;
+}
