@@ -23,7 +23,8 @@ body {
     text-align: center;
     color: #fff;
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: border-color 0.3s;
 }
 
 .app-title p {
@@ -288,4 +289,8 @@ body {
 
 .weather-icon img {
     animation: bounce 3s ease-in-out infinite;
+}
+
+.app-container:hover {
+    border-color: rgba(255, 255, 255, 0.25);
 }
