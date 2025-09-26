@@ -65,7 +65,7 @@ body {
 .search-bar button {
     padding: 0.7rem 1rem;
     border: none;
-    border-radius: 12px;
+    border-radius: 0 12px 12px 0;
     background: rgba(255, 255, 255, 0.2);
     color: #fff;
     font-size: 1.1rem;
