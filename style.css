@@ -295,3 +295,16 @@ body {
 .app-container:hover {
     border-color: rgba(255, 255, 255, 0.25);
 }
+
+.forecast-grid::-webkit-scrollbar {
+    height: 4px;
+}
+
+.forecast-grid::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.forecast-grid::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+}
