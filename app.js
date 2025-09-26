@@ -1,4 +1,4 @@
-const API_KEY = ''; // Get from openweathermap.org
+const API_KEY = ''; // Replace with your OpenWeatherMap API key
 const BASE_URL = 'https://api.openweathermap.org/data/2.5/weather';
 const FORECAST_URL = 'https://api.openweathermap.org/data/2.5/forecast';
 
