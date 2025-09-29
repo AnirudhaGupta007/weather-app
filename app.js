@@ -100,6 +100,7 @@ function updateWeatherData(data) {
     weather.country = data.sys.country;
     weather.humidity = data.main.humidity;
     weather.windSpeed = Math.round(data.wind.speed * 3.6);
+    weather.windDeg = data.wind.deg || 0;
     weather.feelsLike = Math.round(data.main.feels_like);
     weather.pressure = data.main.pressure;
     weather.visibility = Math.round((data.visibility || 0) / 1000);
