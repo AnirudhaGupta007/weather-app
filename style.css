@@ -205,7 +205,7 @@ body {
     background: rgba(255, 255, 255, 0.08);
     border-radius: 12px;
     text-align: center;
-    transition: background 0.3s;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.2s;
 }
 
 .forecast-day:hover {
