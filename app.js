@@ -107,7 +107,7 @@ function updateWeatherData(data) {
 }
 
 function displayWeather() {
-    elements.icon.src = `icons/${weather.iconId}.png`;
+    elements.icon.src = `icons/${weather.iconId || '01d'}.png`;
     elements.temp.innerHTML = `${weather.temperature.value}&deg;C`;
     elements.desc.textContent = weather.description;
     elements.location.textContent = `${weather.city}, ${weather.country}`;
