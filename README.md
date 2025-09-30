@@ -21,3 +21,6 @@ A weather forecast app built with vanilla JavaScript and the OpenWeatherMap API.
 - OpenWeatherMap API
 - Geolocation API
 - LocalStorage for recent searches
+
+## Screenshots
+*Coming soon*
