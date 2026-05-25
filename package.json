@@ -1,0 +1,7 @@
+{
+  "name": "skycast",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "sed -i \"s/const API_KEY = '';/const API_KEY = '${API_KEY}';/g\" app.js"
+  }
+}
